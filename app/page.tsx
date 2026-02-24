@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import React from "react";
 import { FaUsers, FaCog, FaWallet, FaChartBar, FaLock, FaList } from "react-icons/fa";
 
@@ -22,9 +23,9 @@ export default function HomePage() {
             Velkei Admin
           </h1>
 
-          <button className="bg-white text-emerald-600 px-4 py-2 rounded-xl font-medium shadow">
+          <Link href={'/login'} className="bg-white text-emerald-600 px-4 py-2 rounded-xl font-medium shadow">
             Authenticate
-          </button>
+          </Link>
         </div>
       </div>
 

@@ -1,0 +1,182 @@
+app/
+│
+├── login/
+│     page.tsx
+│
+├── (dashboard)/
+│     layout.tsx   ← User Dashboard Layout
+│     page.tsx
+│
+├── components/
+│     Navbar.tsx
+│
+├── lib/
+│     api.ts
+│     auth.ts
+│
+├── providers/
+│     ThemeProvider.tsx
+│
+└── middleware.ts
+
+
+
+
+
+
+my-app/
+│
+├── app/
+│   ├── layout.tsx
+│   ├── page.tsx                # Dashboard Home
+│
+│   ├── general-settings/
+│   │   ├── change-password/page.tsx
+│   │   ├── deposit-chips/page.tsx
+│   │   ├── search-users/page.tsx
+│   │   ├── website-setting/page.tsx
+│   │   ├── default-setting/page.tsx
+│   │   ├── concurrent-users/page.tsx
+│   │   ├── p2p-settings/page.tsx
+│   │   ├── surveillance/page.tsx
+│   │   └── white-label-limit/page.tsx
+│
+│   ├── match-bets/
+│   │   ├── active-match-list/page.tsx
+│   │   ├── inactive-match-list/page.tsx
+│   │   ├── rejected-bets/page.tsx
+│   │   ├── update-fancy-status/page.tsx
+│   │   └── suspended-result/page.tsx
+│
+│   ├── user-message/
+│   │   ├── user-message/page.tsx
+│   │   ├── hyper-message/page.tsx
+│   │   ├── important-message/page.tsx
+│   │   ├── image-message/page.tsx
+│   │   ├── inactive-users/page.tsx
+│   │   ├── bet-locked-users/page.tsx
+│   │   ├── deleted-users/page.tsx
+│   │   └── cheat-bets/page.tsx
+│
+│   ├── website/
+│   │   ├── sports-main-market/page.tsx
+│   │   ├── all-website-setting/page.tsx
+│   │   ├── dashboard-image/page.tsx
+│   │   └── banner-setting/page.tsx
+│
+├── components/
+│   ├── dashboard/
+│   │   ├── DashboardCard.tsx
+│   │   ├── DashboardSection.tsx
+│   │   └── Sidebar.tsx
+│   │
+│   └── ui/
+│       ├── Button.tsx
+│       ├── Card.tsx
+│       └── Modal.tsx
+│
+├── lib/
+│   ├── api.ts
+│   ├── auth.ts
+│   ├── db.ts
+│   └── utils.ts
+│
+├── hooks/
+│   └── useAuth.ts
+│
+├── types/
+│   └── index.ts
+│
+├── public/
+│
+└── package.json
+
+
+
+
+my-app/
+│
+├── app/
+│   ├── layout.tsx
+│   ├── page.tsx                  # Dashboard Home
+│
+│   ├── (dashboard)/              # Route Group (URL এ দেখাবে না)
+│   │
+│   │   ├── download-list/
+│   │   │   └── page.tsx
+│   │   │
+│   │   ├── my-account/
+│   │   │   ├── profile/page.tsx
+│   │   │   ├── change-password/page.tsx
+│   │   │   └── activity-log/page.tsx
+│   │   │
+│   │   ├── my-report/
+│   │   │   ├── daily-report/page.tsx
+│   │   │   ├── profit-loss/page.tsx
+│   │   │   └── transaction-report/page.tsx
+│   │   │
+│   │   ├── bet-list/
+│   │   │   ├── open-bets/page.tsx
+│   │   │   ├── settled-bets/page.tsx
+│   │   │   └── rejected-bets/page.tsx
+│   │   │
+│   │   ├── risk-management/
+│   │   │   ├── limit-settings/page.tsx
+│   │   │   └── exposure-control/page.tsx
+│   │   │
+│   │   ├── banking/
+│   │   │   ├── deposit/page.tsx
+│   │   │   ├── withdraw/page.tsx
+│   │   │   └── transaction-history/page.tsx
+│   │   │
+│   │   ├── banking-method/
+│   │   │   └── page.tsx
+│   │   │
+│   │   ├── block-market/
+│   │   │   └── page.tsx
+│   │   │
+│   │   ├── add-match/
+│   │   │   └── page.tsx
+│   │   │
+│   │   ├── admin-setting/
+│   │   │   ├── roles/page.tsx
+│   │   │   └── permissions/page.tsx
+│   │   │
+│   │   ├── company-payment/
+│   │   │   └── page.tsx
+│   │   │
+│   │   ├── result/
+│   │   │   └── page.tsx
+│   │   │
+│   │   ├── old-result/
+│   │   │   └── page.tsx
+│   │   │
+│   │   ├── deposit-request/
+│   │   │   └── page.tsx
+│   │   │
+│   │   ├── withdraw-request/
+│   │   │   └── page.tsx
+│   │   │
+│   │   └── privileges/
+│   │       └── page.tsx
+│
+├── components/
+│   ├── layout/
+│   │   ├── TopNavbar.tsx
+│   │   ├── Sidebar.tsx
+│   │   └── DashboardLayout.tsx
+│   │
+│   ├── navbar/
+│   │   ├── NavItem.tsx
+│   │   ├── NavDropdown.tsx
+│   │   └── NavLink.tsx
+│
+├── lib/
+│   ├── api.ts
+│   ├── auth.ts
+│   └── utils.ts
+
+
+
+
+
