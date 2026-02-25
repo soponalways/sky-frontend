@@ -72,6 +72,9 @@ body {
 
 /* Scrollbar */
 
+html body {
+  overflow-y: scroll;
+}
 
 *::-webkit-scrollbar {
   height: 8px;
@@ -79,7 +82,8 @@ body {
 }
 
 *::-webkit-scrollbar-track {
-  background: #e5e7eb;
+  /* background: #e5e7eb; */
+  background: #059669;
 }
 
 *::-webkit-scrollbar-thumb {
@@ -103,9 +107,9 @@ body {
 /* Firefox */
 * {
   scrollbar-width: thin;
-  scrollbar-color: #10b981 #e5e7eb;
+  scrollbar-color: #10b981 #059669;
 }
 
 .dark * {
-  scrollbar-color: #10b981 #1f2937;
+  scrollbar-color: #10b981 #059669;
 }

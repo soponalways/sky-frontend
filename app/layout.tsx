@@ -30,7 +30,7 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         <MyThemeProvider>
-          <Navbar />
+          {/* <Navbar /> */}
           {children}
         </MyThemeProvider>
       </body>

@@ -62,103 +62,103 @@ const navItems = [
 
     {
         name: "Downline List",
-        route: "/downline-list",
+        route: "/dashboard/downline-list",
         icon: FaUsers
     },
 
     {
         name: "My Account",
-        route: "/my-account",
+        route: "/dashboard/my-account",
         icon: FaUser
     },
 
     {
         name: "My Report",
-        route: "/my-report",
+        route: "/dashboard/my-report",
         icon: FaFileAlt
     },
 
     {
         name: "BetList",
-        route: "/bet-list",
+        route: "/dashboard/bet-list",
         icon: FaList
     },
 
     {
         name: "BetListLive",
-        route: "/bet-list-live",
+        route: "/dashboard/bet-list-live",
         icon: FaChartLine
     },
 
     {
         name: "Risk Management",
-        route: "/risk-management",
+        route: "/dashboard/risk-management",
         icon: FaExclamationTriangle
     },
 
     {
         name: "Banking",
-        route: "/banking",
+        route: "/dashboard/banking",
         icon: FaUniversity
     },
 
     {
         name: "Banking Method",
-        route: "/banking-method",
+        route: "/dashboard/banking-method",
         icon: FaCreditCard
     },
 
     {
         name: "Block Market",
-        route: "/block-market",
+        route: "/dashboard/block-market",
         icon: FaBan
     },
 
     {
         name: "Add The Match",
-        route: "/add-match",
+        route: "/dashboard/add-match",
         icon: FaPlusSquare
     },
 
     {
         name: "Admin Setting",
-        route: "/admin-setting",
+        route: "/dashboard/admin-setting",
         icon: FaCogs
     },
 
     {
         name: "Company Payment",
-        route: "/company-payment",
+        route: "/dashboard/company-payment",
         icon: FaMoneyBill
     },
 
     {
         name: "Result",
-        route: "/result",
+        route: "/dashboard/result",
         icon: FaCheckCircle
     },
 
     {
         name: "Old Result",
-        route: "/old-result",
+        route: "/dashboard/old-result",
         icon: FaHistory
     },
 
     {
         name: "Deposit Request",
-        route: "/deposit-request",
+        route: "/dashboard/deposit-request",
         icon: FaDownload
     },
 
     {
         name: "Withdraw Request",
-        route: "/withdraw-request",
+        route: "/dashboard/withdraw-request",
         icon: FaUpload
     },
 
     {
         name: "Privileges",
-        route: "/privileges",
+        route: "/dashboard/privileges",
         icon: FaKey
     }
 
