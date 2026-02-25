@@ -4,7 +4,7 @@ export const getDownlineList = async (search: string, status: string) => {
 
     // 🔥 এখানে তোমার backend API বসবে
 
-    const res = await api.get("/downline-list", {
+    const res = await api.get("api/admin/downline-list", {
 
         params: {
             search,
