@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import MyThemeProvider from "@/providers/ThemeProvider";
 import ReactQueryProvider from "@/providers/ReactQueryProvider";
+import { AuthProvider } from "@/context/AuthContext";
 // import Navbar from "@/components/Navbar";
 
 const geistSans = Geist({
@@ -31,10 +32,12 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         <ReactQueryProvider>
-          <MyThemeProvider>
-            {/* <Navbar /> */}
-            {children}
-          </MyThemeProvider>
+          <AuthProvider>
+            <MyThemeProvider>
+              {/* <Navbar /> */}
+              {children}
+            </MyThemeProvider>
+          </AuthProvider>
         </ReactQueryProvider>
       </body>
     </html>

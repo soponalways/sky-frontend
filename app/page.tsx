@@ -1,10 +1,13 @@
 "use client";
 
+import { useAuth } from "@/context/AuthContext";
 import Link from "next/link";
 import React from "react";
 import { FaUsers, FaCog, FaWallet, FaChartBar, FaLock, FaList } from "react-icons/fa";
 
 export default function HomePage() {
+  const { user, loading } = useAuth();
+  console.log({ user, loading });
   const cards = [
     { title: "My Account", icon: <FaUsers size={26} /> },
     { title: "Bet List", icon: <FaList size={26} /> },
@@ -23,9 +26,18 @@ export default function HomePage() {
             Velkei Admin
           </h1>
 
-          <Link href={'/login'} className="bg-white text-emerald-600 px-4 py-2 rounded-xl font-medium shadow">
-            Authenticate
-          </Link>
+          {
+            loading ? "Loading..." : <div>
+              {
+                user ? <Link href={'/dashboard'} className="bg-white text-emerald-600 px-4 py-2 rounded-xl font-medium shadow">
+                  Go to Dashboard
+                </Link> :
+                  <Link href={'/login'} className="bg-white text-emerald-600 px-4 py-2 rounded-xl font-medium shadow">
+                    Authenticate
+                  </Link>
+              }
+            </div>
+          }
         </div>
       </div>
 
