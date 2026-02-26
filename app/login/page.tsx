@@ -31,7 +31,9 @@ export default function LoginPage() {
 
             // ✅ redirect dashboard
 
-            router.push("/dashboard");
+            if (res.data?.success === true) {
+                router.push("/dashboard");
+            }
 
         } catch (e) {
 

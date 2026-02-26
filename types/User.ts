@@ -15,6 +15,10 @@ export interface User {
     commission_rate: number;
     createdAt: string; // ISO string
     updatedAt: string; // ISO string
+    Wallet: {
+        id: number,
+        balance: number
+    }
 };
 
 export interface AuthContextType {
