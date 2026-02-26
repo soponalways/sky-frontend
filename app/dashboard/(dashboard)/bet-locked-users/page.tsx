@@ -43,79 +43,78 @@ export default function BetLockedUsersPage() {
 
             <div className="bg-white shadow rounded-lg overflow-hidden">
 
-                {data?.data?.length === 0 ? (
+                {/* {data?.data?.length === 0 ?  */}
 
-                    <div className="p-10 text-center">
 
-                        <h2 className="text-xl font-semibold text-gray-600">
-                            No Bet Locked Users Found
-                        </h2>
+                <table className="w-full text-sm text-left">
 
-                        <p className="text-gray-400 mt-2">
-                            Currently there are no users with bet locked status.
-                        </p>
+                    <thead className="bg-gray-100">
+                        <tr>
+                            <th className="p-3">ID</th>
+                            <th className="p-3">Username</th>
+                            <th className="p-3">Role</th>
+                            <th className="p-3">Bet Status</th>
+                            <th className="p-3">Balance</th>
+                            <th className="p-3">Created</th>
+                        </tr>
+                    </thead>
 
-                    </div>
+                    <tbody>
 
-                ) : (
+                        {data?.data.length === 0 || data?.data?.map((user: User) => (
 
-                    <table className="w-full text-sm text-left">
+                            <tr
+                                key={user.id}
+                                className="border-t hover:bg-gray-50"
+                            >
 
-                        <thead className="bg-gray-100">
-                            <tr>
-                                <th className="p-3">ID</th>
-                                <th className="p-3">Username</th>
-                                <th className="p-3">Role</th>
-                                <th className="p-3">Bet Status</th>
-                                <th className="p-3">Balance</th>
-                                <th className="p-3">Created</th>
+                                <td className="p-3">
+                                    {user.id}
+                                </td>
+
+                                <td className="p-3 font-medium">
+                                    {user.username}
+                                </td>
+
+                                <td className="p-3">
+                                    {user.role}
+                                </td>
+
+                                <td className="p-3">
+                                    <span className="bg-yellow-100 text-yellow-700 px-2 py-1 rounded">
+                                        Locked
+                                    </span>
+                                </td>
+
+                                <td className="p-3">
+                                    {user?.Wallet?.balance || "0"}
+                                </td>
+
+                                <td className="p-3">
+                                    {new Date(user.createdAt).toLocaleDateString()}
+                                </td>
+
                             </tr>
-                        </thead>
 
-                        <tbody>
+                        ))}
 
-                            {data?.data?.map((user: User) => (
+                    </tbody>
 
-                                <tr
-                                    key={user.id}
-                                    className="border-t hover:bg-gray-50"
-                                >
+                </table>
 
-                                    <td className="p-3">
-                                        {user.id}
-                                    </td>
+                {data?.data?.length === 0 && <div className="p-10 text-center">
 
-                                    <td className="p-3 font-medium">
-                                        {user.username}
-                                    </td>
+                    <h2 className="text-xl font-semibold text-gray-600">
+                        No Bet Locked Users Found
+                    </h2>
 
-                                    <td className="p-3">
-                                        {user.role}
-                                    </td>
+                    <p className="text-gray-400 mt-2">
+                        Currently there are no users with bet locked status.
+                    </p>
 
-                                    <td className="p-3">
-                                        <span className="bg-yellow-100 text-yellow-700 px-2 py-1 rounded">
-                                            Locked
-                                        </span>
-                                    </td>
+                </div>
 
-                                    <td className="p-3">
-                                        {user?.Wallet?.balance || "0"}
-                                    </td>
-
-                                    <td className="p-3">
-                                        {new Date(user.createdAt).toLocaleDateString()}
-                                    </td>
-
-                                </tr>
-
-                            ))}
-
-                        </tbody>
-
-                    </table>
-
-                )}
+                }
 
             </div>
 
